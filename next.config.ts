@@ -7,6 +7,11 @@ const nextConfig: NextConfig = {
   },
   experimental: {
     optimizePackageImports: ['lucide-react', 'framer-motion'],
+    serverActions: {
+      // Doc photos on the thank-you step can each be up to 8MB, plus multipart
+      // overhead, so the default 1MB action body limit is raised to fit two.
+      bodySizeLimit: '25mb',
+    },
   },
   async redirects() {
     return [

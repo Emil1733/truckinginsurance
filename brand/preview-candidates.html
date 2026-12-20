@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Logo candidates, pick one</title>
+<style>
+  body { margin: 0; background: #0f1115; color: #e2e8f0; font-family: system-ui, sans-serif; padding: 28px 20px 60px; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  .sub { color: #94a3b8; font-size: 13px; margin: 0 0 28px; }
+  .cand { background: #1a1d23; border: 1px solid #2b3039; border-radius: 14px; padding: 22px; margin-bottom: 26px; max-width: 860px; }
+  .cand h2 { margin: 0 0 4px; font-size: 17px; }
+  .cand .desc { color: #94a3b8; font-size: 13px; margin: 0 0 18px; }
+  .row { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; margin-bottom: 14px; }
+  .panel { border-radius: 10px; padding: 14px; text-align: center; }
+  .p-dark { background: #0f1115; outline: 1px solid #2b3039; }
+  .p-light { background: #eef1f5; }
+  .label { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; margin-top: 8px; }
+  .p-light .label { color: #0f1115; }
+  .header-mock { display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: #0f1115; outline: 1px solid #2b3039; border-radius: 10px; max-width: 560px; }
+  .wordmark { line-height: 1; }
+  .wordmark .top { display: block; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #94a3b8; font-weight: 500; }
+  .wordmark .brand { display: block; margin-top: 6px; font-size: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #ff5c00; font-family: 'Arial Narrow', 'Oswald', sans-serif; }
+  .sizes { display: flex; align-items: flex-end; gap: 22px; flex-wrap: wrap; }
+  img { display: block; }
+</style>
+</head>
+<body>
+
+<h1>Three AI-generated candidates, backgrounds removed</h1>
+<p class="sub">Gemini 3 Pro Image, generated with your exact brand colors. Judge them on dark AND light, small AND large. Reply with 1, 2 or 3 (or "mix", "redo", "tweak X").</p>
+
+<div class="cand">
+  <h2>Candidate 1 - clean shield, quiet details</h2>
+  <p class="desc">Minimal truck front, three grille slots, no extra noise. The quietest of the three.</p>
+  <div class="row">
+    <div class="header-mock">
+      <img src="cand-1.png" alt="Candidate 1 badge" width="36" />
+      <span class="wordmark"><span class="top">Truck Coverage</span><span class="brand">Experts</span></span>
+    </div>
+  </div>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand-1.png" width="16" /><img src="cand-1.png" width="48" /><img src="cand-1.png" width="96" /></div><span class="label">on the site background</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand-1.png" width="48" /><img src="cand-1.png" width="96" /></div><span class="label">on light / print</span></div>
+  </div>
+</div>
+
+<div class="cand">
+  <h2>Candidate 2 - badge with marker lights and a road stripe</h2>
+  <p class="desc">Three roof marker lights above the windshield and a bold orange stripe near the point. Busier, more "highway".</p>
+  <div class="row">
+    <div class="header-mock">
+      <img src="cand-2.png" alt="Candidate 2 badge" width="36" />
+      <span class="wordmark"><span class="top">Truck Coverage</span><span class="brand">Experts</span></span>
+    </div>
+  </div>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand-2.png" width="16" /><img src="cand-2.png" width="48" /><img src="cand-2.png" width="96" /></div><span class="label">on the site background</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand-2.png" width="48" /><img src="cand-2.png" width="96" /></div><span class="label">on light / print</span></div>
+  </div>
+</div>
+
+<div class="cand">
+  <h2>Candidate 3 - full lockup, text drawn by the model</h2>
+  <p class="desc">Badge plus the whole wordmark as one image. Most complete, but AI-drawn letters can look slightly off up close.</p>
+  <div class="row">
+    <div class="panel p-dark"><img src="cand-3.png" width="300" /><span class="label">on the site background</span></div>
+    <div class="panel p-light"><img src="cand-3.png" width="300" /><span class="label">on light / print</span></div>
+  </div>
+</div>
+
+<p class="sub">The wordmark next to 1 and 2 is real HTML text (crisp at every size, stays as it is now); only the badge would be the generated image. A 36px badge is about 3-5 KB, so no measurable effect on page speed.</p>
+
+</body>
+</html>

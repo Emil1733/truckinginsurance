@@ -1,10 +1,15 @@
 @import "tailwindcss";
 
 @theme inline {
+  --color-industrial-950: #0a0c0f;
   --color-industrial-900: #0f1115;
   --color-industrial-800: #1a1d23;
   --color-industrial-700: #2b3039;
-  --color-industrial-500: #71717a;
+  --color-industrial-600: #3f4652;
+  --color-industrial-500: #7d8590;
+  --color-industrial-400: #a2aab6;
+  --color-industrial-300: #c9cfd8;
+  --color-industrial-200: #e2e8f0;
 
   --color-safety-orange: #ff5c00;
   --color-safety-yellow: #dfff00;

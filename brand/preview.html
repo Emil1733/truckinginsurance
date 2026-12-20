@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TCE shield badge preview</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; color: #e2e8f0; }
+  section { padding: 32px 20px; }
+  h2 { font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.7; margin: 0 0 20px; }
+  .dark { background: #0f1115; }
+  .light { background: #eef1f5; color: #0f1115; }
+  .sizes { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 24px; }
+  .size { text-align: center; }
+  .size .label { font-size: 11px; opacity: 0.6; margin-top: 8px; }
+  .header-mock {
+    display: flex; align-items: center; gap: 12px;
+    padding: 16px 20px; border: 1px solid #2b3039; border-radius: 10px;
+    background: #0f1115; max-width: 560px; margin-bottom: 32px;
+  }
+  .wordmark { line-height: 1; }
+  .wordmark .top {
+    display: block; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: #94a3b8; font-weight: 500;
+  }
+  .wordmark .brand {
+    display: block; margin-top: 6px; font-size: 20px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.04em; color: #ff5c00; font-family: 'Arial Narrow', 'Oswald', sans-serif;
+  }
+  .light .header-mock { background: #eef1f5; border-color: #d6dbe3; }
+  .light .wordmark .top { color: #64748b; }
+  .note { font-size: 12px; opacity: 0.65; margin-top: 24px; max-width: 560px; line-height: 1.5; }
+</style>
+</head>
+<body>
+
+<section class="dark">
+  <h2>Site header, real size (h-16 bar)</h2>
+  <div class="header-mock">
+    <svg viewBox="0 0 64 64" width="36" height="36" role="img" aria-label="badge">
+      <path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/>
+      <rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/>
+      <rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/>
+      <rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/>
+      <rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/>
+      <rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/>
+      <rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/>
+      <rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/>
+      <rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/>
+      <rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/>
+    </svg>
+    <span class="wordmark">
+      <span class="top">Truck Coverage</span>
+      <span class="brand">Experts</span>
+    </span>
+  </div>
+
+  <h2>Badge alone, favicon to print</h2>
+  <div class="sizes">
+    <div class="size"><svg viewBox="0 0 64 64" width="16" height="16"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">16px tab</div></div>
+    <div class="size"><svg viewBox="0 0 64 64" width="24" height="24"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">24px</div></div>
+    <div class="size"><svg viewBox="0 0 64 64" width="32" height="32"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">32px</div></div>
+    <div class="size"><svg viewBox="0 0 64 64" width="48" height="48"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">48px</div></div>
+    <div class="size"><svg viewBox="0 0 64 64" width="64" height="64"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">64px</div></div>
+    <div class="size"><svg viewBox="0 0 64 64" width="128" height="128"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">128px print</div></div>
+  </div>
+  <p class="note">Charcoal shield #1a1d23, safety-orange edge #ff5c00, silver truck #e2e8f0. The grille is cut out of the shield so the badge stays flat and industrial, no gradients.</p>
+</section>
+
+<section class="light">
+  <h2>Same badge on a light surface (print, white PDFs)</h2>
+  <div class="sizes">
+    <div class="size"><svg viewBox="0 0 64 64" width="48" height="48"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">48px</div></div>
+    <div class="size"><svg viewBox="0 0 64 64" width="96" height="96"><path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/><rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/><rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/><rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/><rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/><rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/><rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/></svg><div class="label">96px</div></div>
+  </div>
+</section>
+
+</body>
+</html>

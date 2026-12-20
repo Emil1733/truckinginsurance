@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Logo round 3: same brief, two models, real font</title>
+<style>
+  @font-face { font-family: 'Oswald'; src: url('oswald-600.ttf') format('truetype'); font-weight: 600; }
+  @font-face { font-family: 'Oswald'; src: url('oswald-700.ttf') format('truetype'); font-weight: 700; }
+  body { margin: 0; background: #0f1115; color: #e2e8f0; font-family: system-ui, sans-serif; padding: 28px 20px 60px; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  .sub { color: #94a3b8; font-size: 13px; margin: 0 0 28px; max-width: 760px; line-height: 1.55; }
+  hgroup { margin: 26px 0 8px; }
+  hgroup h2 { margin: 0; font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase; color: #ff5c00; }
+  .cand { background: #1a1d23; border: 1px solid #2b3039; border-radius: 14px; padding: 22px; margin-bottom: 18px; max-width: 900px; }
+  .cand h3 { margin: 0 0 4px; font-size: 16px; }
+  .cand .desc { color: #94a3b8; font-size: 13px; margin: 0 0 16px; }
+  .row { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; margin-bottom: 14px; }
+  .panel { border-radius: 10px; padding: 16px; text-align: center; }
+  .p-dark { background: #0f1115; outline: 1px solid #2b3039; }
+  .p-light { background: #eef1f5; }
+  .label { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; margin-top: 8px; }
+  .p-light .label { color: #0f1115; }
+  .sizes { display: flex; align-items: flex-end; gap: 22px; flex-wrap: wrap; }
+  img { display: block; }
+
+  .header-mock { display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: #0f1115; outline: 1px solid #2b3039; border-radius: 10px; max-width: 560px; }
+  .wm { line-height: 1; font-family: 'Oswald', 'Arial Narrow', sans-serif; }
+  .wm .top { display: block; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #94a3b8; font-weight: 600; font-family: system-ui, sans-serif; }
+  .wm .brand { display: block; margin-top: 5px; font-size: 21px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #ffffff; }
+  .wm .brand .dot { color: #ff5c00; }
+  .wm.orange .brand { color: #ff5c00; }
+  .wm .rule { display: block; height: 3px; background: #ff5c00; margin: 5px 0 7px; width: 100%; }
+  .variants { display: flex; flex-direction: column; gap: 14px; }
+  .vlabel { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; }
+</style>
+</head>
+<body>
+
+<h1>Round 3: same brief, two models, the real Oswald font</h1>
+<p class="sub">This page now uses the site's actual Oswald, so the type looks the way it will on the site. First the typographic route (no drawing = nothing can look cheap), then the marks, labeled by who drew them.</p>
+
+<hgroup><h2>W - typographic route (real Oswald)</h2></hgroup>
+<div class="cand">
+  <div class="variants">
+    <div>
+      <div class="vlabel">W1 - white EXPERTS, orange lane-reflector period</div>
+      <div class="header-mock"><span class="wm"><span class="top">Truck Coverage</span><span class="brand">Experts<span class="dot">.</span></span></span></div>
+    </div>
+    <div>
+      <div class="vlabel">W2 - white EXPERTS sitting on an orange road line</div>
+      <div class="header-mock"><span class="wm"><span class="top">Truck Coverage</span><span class="rule"></span><span class="brand">Experts</span></span></div>
+    </div>
+    <div>
+      <div class="vlabel">W3 - EXPERTS in safety orange, quiet top line</div>
+      <div class="header-mock"><span class="wm orange"><span class="top">Truck Coverage</span><span class="brand">Experts</span></span></div>
+    </div>
+  </div>
+  <p class="desc" style="margin-top:14px">Razor sharp at every size, zero image bytes, ages like FedEx. Any of these can also carry a small mark next to it (see below).</p>
+</div>
+
+<hgroup><h2>M1 - hand-built vector: solid shield, truck cut out</h2></hgroup>
+<div class="cand">
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand-h1.svg" width="20" /><img src="cand-h1.svg" width="48" /><img src="cand-h1.svg" width="96" /></div><span class="label">on the site background</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand-h1.svg" width="48" /><img src="cand-h1.svg" width="96" /></div><span class="label">on light / print</span></div>
+  </div>
+  <div class="row"><div class="header-mock"><img src="cand-h1.svg" width="36" /><span class="wm"><span class="top">Truck Coverage</span><span class="brand">Experts</span></span></div></div>
+  <p class="desc">One color, no border, no gradients, true vector (crisp at any size).</p>
+</div>
+
+<hgroup><h2>Gemini 3 Pro Image (the earlier round)</h2></hgroup>
+<div class="cand">
+  <h3>G-A: solid shield, grille cut out</h3>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand2-1.png" width="20" /><img src="cand2-1.png" width="48" /><img src="cand2-1.png" width="96" /></div><span class="label">dark</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand2-1.png" width="48" /><img src="cand2-1.png" width="96" /></div><span class="label">light</span></div>
+  </div>
+</div>
+<div class="cand">
+  <h3>G-B: lane-dash shield</h3>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand2-2.png" width="20" /><img src="cand2-2.png" width="48" /><img src="cand2-2.png" width="96" /></div><span class="label">dark</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand2-2.png" width="48" /><img src="cand2-2.png" width="96" /></div><span class="label">light</span></div>
+  </div>
+</div>
+<div class="cand">
+  <h3>G-C: T monogram as a road</h3>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand2-3.png" width="20" /><img src="cand2-3.png" width="48" /><img src="cand2-3.png" width="96" /></div><span class="label">dark</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand2-3.png" width="48" /><img src="cand2-3.png" width="96" /></div><span class="label">light</span></div>
+  </div>
+</div>
+<div class="cand">
+  <h3>G-D: full lockup</h3>
+  <div class="row">
+    <div class="panel p-dark"><img src="cand2-4.png" width="320" /><span class="label">dark</span></div>
+    <div class="panel p-light"><img src="cand2-4.png" width="320" /><span class="label">light</span></div>
+  </div>
+</div>
+
+<hgroup><h2>GPT Image 2 (same brief, different model - the A/B test)</h2></hgroup>
+<div class="cand">
+  <h3>O-A: solid shield, grille cut out</h3>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand3-a.png" width="20" /><img src="cand3-a.png" width="48" /><img src="cand3-a.png" width="96" /></div><span class="label">dark</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand3-a.png" width="48" /><img src="cand3-a.png" width="96" /></div><span class="label">light</span></div>
+  </div>
+</div>
+<div class="cand">
+  <h3>O-B: lane-dash shield</h3>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand3-b.png" width="20" /><img src="cand3-b.png" width="48" /><img src="cand3-b.png" width="96" /></div><span class="label">dark</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand3-b.png" width="48" /><img src="cand3-b.png" width="96" /></div><span class="label">light</span></div>
+  </div>
+</div>
+<div class="cand">
+  <h3>O-C: full lockup</h3>
+  <div class="row">
+    <div class="panel p-dark"><img src="cand3-c.png" width="320" /><span class="label">dark</span></div>
+    <div class="panel p-light"><img src="cand3-c.png" width="320" /><span class="label">light</span></div>
+  </div>
+</div>
+
+<p class="sub">My pick stands: W1 or W2 for the header with M1 (or O-A) as the favicon. If nothing here clears the bar, the honest move is a human logo designer for a one-time $50-200 (Fiverr Pro or 99designs); I can write the exact brief for them. I cannot see these images myself, so your eye is the judge.</p>
+
+</body>
+</html>

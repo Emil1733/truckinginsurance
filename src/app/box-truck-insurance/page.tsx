@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight, AlertTriangle, CheckCircle2, FileText, ShieldCheck, Truck } from 'lucide-react';
 import NicheLeadForm from '@/components/NicheLeadForm';
-import { Footer } from '@/components/Footer';
 import { SiteHeader } from '@/components/SiteHeader';
 
 export const metadata = {
@@ -355,7 +354,6 @@ export default function BoxTruckInsuranceHub() {
           </div>
         </section>
       </main>
-      <Footer />
     </div>
   );
 }

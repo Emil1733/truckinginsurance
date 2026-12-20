@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Truck Coverage Experts shield badge">
+  <title>Truck Coverage Experts badge</title>
+  <path d="M10 6 L54 6 L58 10 L50 22 L40 34 L32 62 L24 34 L14 22 L6 10 Z" fill="#1a1d23" stroke="#ff5c00" stroke-width="3"/>
+  <rect x="23" y="12.5" width="18" height="7.5" rx="2" fill="#e2e8f0"/>
+  <rect x="24" y="22" width="16" height="11" rx="2" fill="#e2e8f0"/>
+  <rect x="26.4" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/>
+  <rect x="30.8" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/>
+  <rect x="35.2" y="22.6" width="2.4" height="9.8" fill="#1a1d23"/>
+  <rect x="25.5" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/>
+  <rect x="34.1" y="34" width="4.4" height="4.6" rx="1.2" fill="#ff5c00"/>
+  <rect x="27.6" y="39.6" width="8.8" height="2.6" rx="1.3" fill="#e2e8f0"/>
+  <rect x="29.8" y="46" width="4.4" height="2" rx="1" fill="#ff5c00"/>
+</svg>

@@ -3,7 +3,7 @@ import { Oswald, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { CSPostHogProvider } from './providers';
 import PostHogPageView from "./PostHogPageView";
-import { Footer } from "@/components/Footer";
+import { FooterGate } from "@/components/FooterGate";
 import { Suspense } from 'react';
 
 const oswald = Oswald({
@@ -43,7 +43,7 @@ export default function RootLayout({
             <PostHogPageView />
           </Suspense>
           {children}
-          <Footer />
+          <FooterGate />
         </CSPostHogProvider>
         <script
           type="application/ld+json"

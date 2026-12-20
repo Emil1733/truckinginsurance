@@ -1,7 +1,6 @@
 'use server'
 
-import { supabase } from "@/lib/supabase";
-import { syncQuoteLead } from "@/lib/quote-lead-airtable";
+import { leadWriteClient } from "@/lib/supabase-lead-write";
 import { renewalDate } from "@/lib/lead-attribution";
 export async function submitLead(_previous: { error: string } | { saved: true } | null, formData: FormData) {
   const driver_name = String(formData.get('driver_name') ?? '').trim();
@@ -28,30 +27,21 @@ export async function submitLead(_previous: { error: string } | { saved: true } 
     ...campaign,
   ].filter(Boolean).join(' | ');
 
-  const { error } = await supabase.from('leads').insert({
+  const { error } = await leadWriteClient.from('leads').insert({
     driver_name,
     phone,
     email,
     violation_code,
     cdl_years,
     source: `website:${sourcePage}`,
-    status: 'new'
+    status: 'new',
+    notes,
   });
 
   if (error) {
     console.error('Submission Error:', error);
     return { error: 'We could not save your request. Please try again.' };
   }
-
-  await syncQuoteLead({
-    'Lead Name': driver_name,
-    Phone: phone,
-    Email: email,
-    Source: `website:${sourcePage}`,
-    'Landing Page': sourcePage,
-    Status: 'New',
-    Notes: notes,
-  });
 
   return { saved: true } as const;
 }

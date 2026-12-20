@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Logo round 2: premium directions</title>
+<style>
+  body { margin: 0; background: #0f1115; color: #e2e8f0; font-family: system-ui, sans-serif; padding: 28px 20px 60px; }
+  h1 { font-size: 20px; margin: 0 0 6px; }
+  .sub { color: #94a3b8; font-size: 13px; margin: 0 0 28px; max-width: 720px; line-height: 1.5; }
+  .cand { background: #1a1d23; border: 1px solid #2b3039; border-radius: 14px; padding: 22px; margin-bottom: 26px; max-width: 900px; }
+  .cand h2 { margin: 0 0 4px; font-size: 17px; }
+  .cand .desc { color: #94a3b8; font-size: 13px; margin: 0 0 18px; }
+  .row { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; margin-bottom: 14px; }
+  .panel { border-radius: 10px; padding: 16px; text-align: center; }
+  .p-dark { background: #0f1115; outline: 1px solid #2b3039; }
+  .p-light { background: #eef1f5; }
+  .label { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; margin-top: 8px; }
+  .p-light .label { color: #0f1115; }
+  .sizes { display: flex; align-items: flex-end; gap: 22px; flex-wrap: wrap; }
+  img { display: block; }
+
+  .header-mock { display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: #0f1115; outline: 1px solid #2b3039; border-radius: 10px; max-width: 560px; }
+  .wm { line-height: 1; font-family: 'Arial Narrow', 'Helvetica Neue Condensed', 'Oswald', Impact, sans-serif; }
+  .wm .top { display: block; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #94a3b8; font-weight: 500; }
+  .wm .brand { display: block; margin-top: 5px; font-size: 21px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #ffffff; }
+  .wm .brand .dot { color: #ff5c00; }
+  .wm.orange .brand { color: #ff5c00; }
+  .wm .rule { display: block; height: 3px; background: #ff5c00; margin: 5px 0 7px; width: 100%; }
+  .variants { display: flex; flex-direction: column; gap: 14px; }
+  .vlabel { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; }
+</style>
+</head>
+<body>
+
+<h1>Round 2: one color, one idea, wordmark leads</h1>
+<p class="sub">Top-tier identities are mostly type. The mark, if any, is one shape and one color. Judge the wordmark row first, then the marks. Reply with a letter or "mix".</p>
+
+<div class="cand">
+  <h2>W: The typographic route (recommended)</h2>
+  <p class="desc">No drawing at all. Oswald, which the site already loads, does the work. Three takes; all keep the wordmark as real text, so it stays razor sharp and adds zero weight.</p>
+  <div class="variants">
+    <div>
+      <div class="vlabel">W1 - white EXPERTS, orange period (lane reflector)</div>
+      <div class="header-mock"><span class="wm"><span class="top">Truck Coverage</span><span class="brand">Experts<span class="dot">.</span></span></span></div>
+    </div>
+    <div>
+      <div class="vlabel">W2 - white EXPERTS on an orange road line</div>
+      <div class="header-mock"><span class="wm"><span class="top">Truck Coverage</span><span class="rule"></span><span class="brand">Experts</span></span></div>
+    </div>
+    <div>
+      <div class="vlabel">W3 - EXPERTS in safety orange, quiet top line</div>
+      <div class="header-mock"><span class="wm orange"><span class="top">Truck Coverage</span><span class="brand">Experts</span></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="cand">
+  <h2>M1: solid shield, negative-space truck (hand-built vector)</h2>
+  <p class="desc">One color, no border, no gradients. The truck front is cut out of the orange. Crisp at any size, this one is already a real SVG.</p>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand-h1.svg" width="20" /><img src="cand-h1.svg" width="48" /><img src="cand-h1.svg" width="96" /></div><span class="label">on the site background</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand-h1.svg" width="48" /><img src="cand-h1.svg" width="96" /></div><span class="label">on light / print</span></div>
+  </div>
+  <div class="row"><div class="header-mock"><img src="cand-h1.svg" width="36" /><span class="wm"><span class="top">Truck Coverage</span><span class="brand">Experts</span></span></div></div>
+</div>
+
+<div class="cand">
+  <h2>M2: solid shield with grille cutout, model-drawn</h2>
+  <p class="desc">Same idea as M1 but drawn by Gemini 3 Pro Image; the proportions and cutouts may feel more organic. Compare against M1.</p>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand2-1.png" width="20" /><img src="cand2-1.png" width="48" /><img src="cand2-1.png" width="96" /></div><span class="label">on the site background</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand2-1.png" width="48" /><img src="cand2-1.png" width="96" /></div><span class="label">on light / print</span></div>
+  </div>
+</div>
+
+<div class="cand">
+  <h2>M3: three lane dashes forming a shield</h2>
+  <p class="desc">Pure abstraction: the shield made of highway lane lines. One color, nothing else.</p>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand2-2.png" width="20" /><img src="cand2-2.png" width="48" /><img src="cand2-2.png" width="96" /></div><span class="label">on the site background</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand2-2.png" width="48" /><img src="cand2-2.png" width="96" /></div><span class="label">on light / print</span></div>
+  </div>
+</div>
+
+<div class="cand">
+  <h2>M4: T monogram where the stem is a road</h2>
+  <p class="desc">A letter that is a road. Classic logo grammar: literal but abstract enough to age well.</p>
+  <div class="row">
+    <div class="panel p-dark"><div class="sizes"><img src="cand2-3.png" width="20" /><img src="cand2-3.png" width="48" /><img src="cand2-3.png" width="96" /></div><span class="label">on the site background</span></div>
+    <div class="panel p-light"><div class="sizes"><img src="cand2-3.png" width="48" /><img src="cand2-3.png" width="96" /></div><span class="label">on light / print</span></div>
+  </div>
+</div>
+
+<div class="cand">
+  <h2>L: full lockup drawn by the model</h2>
+  <p class="desc">Mark and wordmark as one image. Only pick this if the letterforms look perfect, because AI letters can wobble up close.</p>
+  <div class="row">
+    <div class="panel p-dark"><img src="cand2-4.png" width="320" /><span class="label">on the site background</span></div>
+    <div class="panel p-light"><img src="cand2-4.png" width="320" /><span class="label">on light / print</span></div>
+  </div>
+</div>
+
+<p class="sub">My pick: W1 or W2 with M1 as the favicon and app mark. Type-led identities read premium and cost nothing in speed; the small mark carries the brand where type cannot.</p>
+
+</body>
+</html>

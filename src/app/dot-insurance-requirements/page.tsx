@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { ArrowRight, CheckCircle2, FileCheck2, SearchCheck, ShieldCheck } from 'lucide-react';
 import NicheLeadForm from '@/components/NicheLeadForm';
-import { Footer } from '@/components/Footer';
 import { SiteHeader } from '@/components/SiteHeader';
 
 export const metadata = {
@@ -33,5 +32,5 @@ export default function DotInsuranceRequirementsPage() {
 
     <section className="max-w-7xl mx-auto px-6 py-16 grid lg:grid-cols-2 gap-12"><div><h2 className="text-3xl font-black text-white mb-5">Information to prepare</h2><ul className="space-y-3 text-slate-300">{['DOT and MC numbers, if applicable', 'Legal business name and address', 'Equipment type, vehicle values, and VINs', 'Cargo and commodities transported', 'Operating radius and states traveled', 'Driver experience, MVRs, and loss history'].map(item => <li key={item} className="flex gap-3"><CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />{item}</li>)}</ul><p className="text-slate-400 leading-relaxed mt-6">If you are hiring or using drivers, organize the <Link href="/driver-qualification-file-checklist" className="font-bold text-blue-300 hover:text-white">Driver Qualification File</Link> separately from the insurance filing records.</p></div><div><h2 className="text-3xl font-black text-white mb-5">Continue your research</h2><div className="space-y-3"><Link href="/trucking-insurance-requirements" className="block border border-slate-700 rounded-xl p-4 hover:border-blue-400 font-bold text-white">Commercial trucking requirements <ArrowRight className="inline w-4 h-4 ml-2" /></Link><Link href="/dot-insurance-lookup" className="block border border-slate-700 rounded-xl p-4 hover:border-blue-400 font-bold text-white">DOT insurance lookup <ArrowRight className="inline w-4 h-4 ml-2" /></Link><Link href="/trucking-insurance-readiness?problem=filing" className="block border border-blue-700 rounded-xl p-4 hover:border-blue-400 font-bold text-blue-200">Build my filing checklist <ArrowRight className="inline w-4 h-4 ml-2" /></Link><Link href="/box-truck-insurance" className="block border border-slate-700 rounded-xl p-4 hover:border-blue-400 font-bold text-white">Box truck insurance guide <ArrowRight className="inline w-4 h-4 ml-2" /></Link><Link href="/hot-shot" className="block border border-slate-700 rounded-xl p-4 hover:border-blue-400 font-bold text-white">Hot shot insurance guide <ArrowRight className="inline w-4 h-4 ml-2" /></Link></div></div></section>
     <section className="max-w-4xl mx-auto px-6 pb-20"><h2 className="text-3xl font-black text-white mb-8">DOT insurance questions</h2>{faqs.map(([question, answer]) => <details key={question} className="border-b border-slate-800 py-5"><summary className="cursor-pointer font-bold text-white text-lg">{question}</summary><p className="text-slate-400 leading-relaxed mt-3">{answer}</p></details>)}</section>
-  </main><Footer /></div>;
+  </main></div>;
 }

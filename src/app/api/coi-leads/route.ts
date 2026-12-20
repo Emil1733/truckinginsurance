@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { createClient } from '@supabase/supabase-js';
+import { leadWriteClient } from '@/lib/supabase-lead-write';
 
 export async function POST(request: Request) {
   try {
@@ -11,14 +11,13 @@ export async function POST(request: Request) {
     }
 
     const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
-    const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
-    if (!SUPABASE_URL || !SUPABASE_KEY) {
+    if (!SUPABASE_URL) {
        console.error('Missing Supabase keys. Skipping DB insert for MVP.');
        return NextResponse.json({ success: true, message: 'Lead captured (Mock - No DB keys)' });
     }
 
-    const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+    const supabase = leadWriteClient;
 
     // Format the payload into notes since our 'leads' table schema is minimal
     const notesStr = `

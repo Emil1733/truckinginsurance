@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { CheckCircle2, FileCheck2, ArrowRight, ClipboardCheck, ShieldCheck } from 'lucide-react';
 import NicheLeadForm from '@/components/NicheLeadForm';
-import { Footer } from '@/components/Footer';
 import { SiteHeader } from '@/components/SiteHeader';
 
 export const metadata = {
@@ -42,5 +41,5 @@ export default function TruckingInsuranceRequirementsPage() {
     <section className="max-w-7xl mx-auto px-6 py-16"><h2 className="text-3xl font-black text-white mb-8">Requirements by trucking operation</h2><div className="grid md:grid-cols-2 lg:grid-cols-7 gap-4">{[['Box truck', '/box-truck-insurance'], ['Hot shot', '/hot-shot'], ['Car hauler', '/insurance/auto-hauler-car-carrier-insurance'], ['Dump trailer', '/insurance/dump-trailer-insurance'], ['Tanker and hazmat', '/insurance/hazmat-tanker-insurance'], ['IFTA records', '/ifta-trucking-requirements'], ['Driver qualification files', '/driver-qualification-file-checklist']].map(([name, href]) => <Link key={href} href={href} className="bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-blue-400"><span className="font-bold text-white">{name}</span><span className="block text-sm text-slate-400 mt-2">Review the guide <ArrowRight className="inline w-4 h-4" /></span></Link>)}</div></section>
 
     <section className="max-w-4xl mx-auto px-6 pb-20"><h2 className="text-3xl font-black text-white mb-8">Trucking insurance requirement questions</h2>{faqs.map(([q, a]) => <details key={q} className="border-b border-slate-800 py-5"><summary className="cursor-pointer font-bold text-white text-lg">{q}</summary><p className="text-slate-400 leading-relaxed mt-3">{a}</p></details>)}</section>
-  </main><Footer /></div>;
+  </main></div>;
 }

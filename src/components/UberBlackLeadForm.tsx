@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { CheckCircle2, ChevronRight, Loader2, ShieldCheck, Car } from "lucide-react";
-import { supabase } from "@/lib/supabase";
+import { submitUberBlackLead } from "@/actions/site-leads";
 
 export default function UberBlackLeadForm({ stateName }: { stateName: string }) {
   const [step, setStep] = useState(1);
@@ -33,26 +33,21 @@ export default function UberBlackLeadForm({ stateName }: { stateName: string }) 
     setLoading(true);
 
     try {
-      // In a real app we might create an 'uber_black_leads' table, 
-      // but for this MVP we insert into a generic 'leads' or create a new row in Supabase.
-      const { error } = await supabase
-        .from('leads')
-        .insert([
-          {
-            lead_type: 'Uber Black',
-            source: localStorage.getItem('affiliate_ref') ? `affiliate_${localStorage.getItem('affiliate_ref')}` : 'organic',
-            first_name: formData.firstName,
-            last_name: formData.lastName,
-            phone: formData.phone,
-            email: formData.email,
-            state: formData.state,
-            metadata: { vehicle: `${formData.vehicleYear} ${formData.vehicleMake}` }
-          }
-        ]);
-        
-      if (error) {
-        // If 'leads' table doesn't exist, we will just simulate success for the MVP
-        console.warn("Supabase insert failed (table might not exist yet), simulating success:", error);
+      // Lead rows are written server-side now: browser code no longer holds
+      // table write access.
+      const res = await submitUberBlackLead({
+        firstName: formData.firstName,
+        lastName: formData.lastName,
+        phone: formData.phone,
+        email: formData.email,
+        vehicleYear: formData.vehicleYear,
+        vehicleMake: formData.vehicleMake,
+        state: formData.state,
+        source: localStorage.getItem('affiliate_ref') ? `affiliate_${localStorage.getItem('affiliate_ref')}` : 'organic',
+      });
+      
+      if (!res.ok) {
+        console.warn("Supabase insert failed:", res.error);
       }
       
       setSuccess(true);

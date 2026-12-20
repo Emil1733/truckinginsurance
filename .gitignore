@@ -32,12 +32,14 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
 
 # vercel
 .vercel
 
 # technical data & database
 *.sql
+!supabase/migrations/*.sql
 *.csv
 *.log
 
@@ -49,6 +51,7 @@ yarn-error.log*
 !next.config.json
 !next-sitemap.json
 !composer.json
+!vercel.json
 
 # typescript
 *.tsbuildinfo

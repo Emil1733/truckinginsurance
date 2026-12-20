@@ -138,3 +138,65 @@ export async function fetchCarrierSafety(dotNumber: string): Promise<{ success: 
     return { success: false, error: "System Error" };
   }
 }
+
+export type CarrierCandidate = {
+  dotNumber: string;
+  legalName: string;
+  phyCity: string;
+  phyState: string;
+};
+
+/**
+ * Find a carrier by company name. Uses the FMCSA name search endpoint, then
+ * pulls the full file of the first match. Never blocks the funnel: on any
+ * failure the caller shows a gentle message and moves on.
+ */
+export async function fetchCarrierByName(
+  companyName: string
+): Promise<{ success: boolean; data?: FMCSAOverview; candidates?: CarrierCandidate[]; error?: string }> {
+  const clean = companyName.trim();
+  if (!clean) return { success: false, error: "Company name required" };
+  if (clean.length < 3) return { success: false, error: "Enter at least 3 letters of the company name" };
+
+  try {
+    const url = `${BASE_URL}/name/${encodeURIComponent(clean)}?webKey=${FMCSA_API_KEY}&start=1&size=10`;
+    console.log(`[FMCSA] Name search: ${url.replace(FMCSA_API_KEY || '', 'HIDDEN')}`);
+
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 8000);
+
+    let res: Response;
+    try {
+      res = await fetch(url, { signal: controller.signal });
+    } finally {
+      clearTimeout(timeoutId);
+    }
+
+    if (!res.ok) {
+      if (res.status === 403) return { success: false, error: "FMCSA lookup is temporarily unavailable" };
+      return { success: false, error: "No FMCSA match found for that name" };
+    }
+
+    const json = await res.json();
+    const items = Array.isArray(json?.content) ? json.content : [];
+    const candidates: CarrierCandidate[] = items
+      .map((item: any) => item?.carrier)
+      .filter((c: any) => c && c.dotNumber)
+      .map((c: any) => ({
+        dotNumber: String(c.dotNumber),
+        legalName: c.legalName || '',
+        phyCity: c.phyCity || '',
+        phyState: c.phyState || '',
+      }));
+
+    if (!candidates.length) return { success: false, error: "No FMCSA match found for that name" };
+
+    const first = await fetchCarrierSafety(candidates[0].dotNumber);
+    if (first.success && first.data) {
+      return { success: true, data: first.data, candidates };
+    }
+    return { success: false, candidates, error: first.error || "Could not pull that file" };
+  } catch (err: any) {
+    return { success: false, error: `Network Error: ${err.message}` };
+  }
+}

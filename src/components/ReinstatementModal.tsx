@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { X, Lock, FileText, CheckCircle2, Loader2 } from "lucide-react";
-import { supabase } from "@/lib/supabase";
+import { submitReinstatementEmail } from "@/actions/site-leads";
 import { useRouter } from "next/navigation";
 
 export function ReinstatementModal({ children }: { children: React.ReactNode }) {
@@ -16,8 +16,8 @@ export function ReinstatementModal({ children }: { children: React.ReactNode }) 
     setStatus("loading");
 
     try {
-      const { error } = await supabase.from('leads').insert({ email, source: 'reinstatement_guide' });
-      if (error) throw error;
+      const res = await submitReinstatementEmail(new FormData(e.currentTarget as HTMLFormElement));
+      if (!res.ok) throw new Error(res.error ?? 'Failed to save');
       
       setStatus("success");
       // Redirect after short delay
@@ -70,7 +70,8 @@ export function ReinstatementModal({ children }: { children: React.ReactNode }) 
                 <div>
                   <label className="block text-xs font-mono text-industrial-500 mb-1 uppercase">Official Work Email</label>
                   <input 
-                    type="email" 
+                    type="email"
+                    name="email"
                     required 
                     placeholder="driver@logistics.com"
                     value={email}
